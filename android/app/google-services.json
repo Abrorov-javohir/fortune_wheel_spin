@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "538172519303",
+    "firebase_url": "https://fortunewheel-f7420-default-rtdb.firebaseio.com",
+    "project_id": "fortunewheel-f7420",
+    "storage_bucket": "fortunewheel-f7420.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:538172519303:android:030087887bebee433a1922",
+        "android_client_info": {
+          "package_name": "com.example.fortune_wheel_spin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCO1gEtZAwuqy6ax20tCnS0NjyIekR7IGo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:538172519303:android:31d47bb1ac30477d3a1922",
+        "android_client_info": {
+          "package_name": "com.example.fotune_wheel_spin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCO1gEtZAwuqy6ax20tCnS0NjyIekR7IGo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
